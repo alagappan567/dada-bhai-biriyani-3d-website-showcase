@@ -4,7 +4,7 @@ Dada Bhai Biriyani is a 3D website for a biryani restaurant and caterer. The ide
 
 It is a concept. The dishes, prices, offers and opening hours are made up, and nothing is really ordered or paid. This is the short, **simplified** story. The exact methods and the source code are not in here.
 
-![The first screen: five hammered pots of biryani on a ring of glowing coals](screenshots/02-hero.jpg)
+![The first screen: five hammered pots of biryani on a ring of glowing coals](screenshots/01-hero.jpg)
 
 ## Contents
 
@@ -36,78 +36,36 @@ One calm green runs through most of the site, with the shadow of a carved window
 ### The opening
 The logo draws itself on plain white, then goes up and sits in the top bar.
 
-![The logo with the steaming pot on a white page](screenshots/01-logo.jpg)
-
 ### The ring of fire
 Five biryanis on burning coals. Turn the ring, and the floor changes colour with the dish.
-
-![Mutton dum biryani in front, on a dark red floor](screenshots/03-mutton.jpg)
-
-![Chicken 65 biryani in front, on an olive green floor](screenshots/04-chicken-65.jpg)
 
 ### Set your table
 The pot in front flies down to a round table. Everything you add flies after it.
 
-![A pot of biryani in the air, on its way from the coals to the table](screenshots/05-flight.jpg)
-
-![The round table full of pots and bowls, with the list beside it](screenshots/06-table.jpg)
-
 ### Layer by layer
 Meat, onions, rice, saffron. One word for each step, and then the lid goes on.
 
-![Marinated chicken in the open pot, with rice and spices floating above it](screenshots/07-meat.jpg)
-
-![The pot filled with white rice, spices floating above](screenshots/08-rice.jpg)
-
-![The closed pot with glowing coals round it in a dark room](screenshots/09-dum.jpg)
+![Marinated chicken in the open pot, with rice and spices floating above it](screenshots/02-layers.jpg)
 
 ### The menu book
 A leather book that opens as you scroll, with three chapters inside.
 
-![The closed menu book with the logo on its cover](screenshots/10-menu-closed.jpg)
-
-![The open book with eight biryanis](screenshots/11-menu-biryani.jpg)
-
-![The open book with sweets and cold drinks](screenshots/12-menu-sweet.jpg)
-
 ### The combos
 Whole meals for one, two, four or twelve people, standing on their own cards.
-
-![Four combo cards with the food on top, the family meal in front](screenshots/13-combos.jpg)
 
 ### Pack the box
 Every dish finds its place in the box. Then the lid closes and a seal is pressed on it.
 
-![The bill beside an open box full of dishes](screenshots/14-order.jpg)
-
-![A stamp pressing the seal on the paper band of the closed box](screenshots/15-seal.jpg)
-
-![The sealed box and the stamped bill](screenshots/16-sealed.jpg)
-
 ### The offers
 Five posters, each with its own colour, its own word and its own biryani.
 
-![The Monsoon offer on red](screenshots/17-monsoon.jpg)
-
-![The Friday offer on green](screenshots/18-friday.jpg)
-
-![The Midnight offer on blue](screenshots/19-midnight.jpg)
-
-![The Monday offer on yellow](screenshots/20-monday.jpg)
-
-![The Welcome offer on purple](screenshots/21-welcome.jpg)
+![The Monsoon offer on red](screenshots/03-offers.jpg)
 
 ### The last screen
 The logo burns in the coals, with only a few words around it.
 
-![The logo glowing in a field of burning coals](screenshots/22-footer.jpg)
-
 ### On a phone
 Every part is arranged again for a tall screen, with the food on top.
-
-![Four phone screens: the ring, the table, the closed pot and the menu](screenshots/23-phone.jpg)
-
-![Four phone screens: a combo, the sealed box, an offer and the last screen](screenshots/24-phone-more.jpg)
 
 ---
 

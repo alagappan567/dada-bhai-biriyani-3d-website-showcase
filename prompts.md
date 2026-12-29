@@ -6,24 +6,24 @@ not how we built it. They will not rebuild this site. Use them as a starting poi
 **Tips**
 
 - Take one idea at a time and look at the result before the next one.
-- Show your AI tool the matching screenshot.
+- Show your AI tool a photo of your own food, or one of the [screenshots](screenshots).
 - Choose your own dish, your own logo and your own colours.
 
 ## Contents
 
-| # | Prompt | Screenshot |
-|---|---|---|
-| 1 | [The idea in one prompt](#1-the-idea-in-one-prompt) | [02-hero.jpg](screenshots/02-hero.jpg) |
-| 2 | [The opening](#2-the-opening) | [01-logo.jpg](screenshots/01-logo.jpg) |
-| 3 | [The ring of fire](#3-the-ring-of-fire) | [03-mutton.jpg](screenshots/03-mutton.jpg) |
-| 4 | [Set your table](#4-set-your-table) | [06-table.jpg](screenshots/06-table.jpg) |
-| 5 | [Layer by layer](#5-layer-by-layer) | [07-meat.jpg](screenshots/07-meat.jpg) |
-| 6 | [The menu book](#6-the-menu-book) | [11-menu-biryani.jpg](screenshots/11-menu-biryani.jpg) |
-| 7 | [The combos](#7-the-combos) | [13-combos.jpg](screenshots/13-combos.jpg) |
-| 8 | [Pack the box](#8-pack-the-box) | [14-order.jpg](screenshots/14-order.jpg) |
-| 9 | [The offers](#9-the-offers) | [17-monsoon.jpg](screenshots/17-monsoon.jpg) |
-| 10 | [The last screen](#10-the-last-screen) | [22-footer.jpg](screenshots/22-footer.jpg) |
-| 11 | [On a phone](#11-on-a-phone) | [23-phone.jpg](screenshots/23-phone.jpg) |
+| # | Prompt |
+|---|---|
+| 1 | [The idea in one prompt](#1-the-idea-in-one-prompt) |
+| 2 | [The opening](#2-the-opening) |
+| 3 | [The ring of fire](#3-the-ring-of-fire) |
+| 4 | [Set your table](#4-set-your-table) |
+| 5 | [Layer by layer](#5-layer-by-layer) |
+| 6 | [The menu book](#6-the-menu-book) |
+| 7 | [The combos](#7-the-combos) |
+| 8 | [Pack the box](#8-pack-the-box) |
+| 9 | [The offers](#9-the-offers) |
+| 10 | [The last screen](#10-the-last-screen) |
+| 11 | [On a phone](#11-on-a-phone) |
 
 ---
 
